@@ -1,218 +1,770 @@
 [
   {
     "id": "mod-data-analyst-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "在 SQL 中，要统计每个城市的订单数量并只保留订单数大于 100 的城市，正确的写法是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "SELECT city, COUNT(*) FROM orders GROUP BY city HAVING COUNT(*) > 100"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "SELECT city, COUNT(*) FROM orders WHERE COUNT(*) > 100 GROUP BY city"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "SELECT city, COUNT(*) FROM orders GROUP BY city WHERE COUNT(*) > 100"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "SELECT city, COUNT(*) > 100 FROM orders GROUP BY city"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“数据分析师训练 环境依赖搭建与运行机制”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "对聚合结果进行过滤必须使用 HAVING 子句，且要写在 GROUP BY 之后。WHERE 在分组前执行，不能引用聚合函数，因此 B、C 都会报错；D 只是把布尔表达式当作列输出，并不能过滤城市。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "SQL",
+      "分组聚合"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-data-analyst-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "pandas 中 df.loc 与 df.iloc 的核心区别是什么？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "loc 按标签（索引名/列名）选取，iloc 按整数位置选取"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "loc 只能选行，iloc 只能选列"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "loc 返回副本，iloc 返回视图"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "两者完全等价，只是写法不同"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“数据分析师训练 配置文件覆盖与属性解析”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "loc 基于标签索引（且切片是闭区间），iloc 基于整数位置（切片是左闭右开）。两者都可以同时选取行和列；返回视图还是副本取决于内部数据布局，与 loc/iloc 本身无关。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "pandas",
+      "索引"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-data-analyst-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "Excel 中 VLOOKUP(A2, Sheet2!A:C, 3, FALSE) 里第四个参数 FALSE 的含义是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "执行精确匹配，找不到完全相等的值就返回 #N/A"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "执行模糊匹配，返回小于查找值的最大值"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "忽略大小写进行匹配"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "从右向左反向查找"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“数据分析师训练 API 接口规范与数据通信”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "第四个参数 range_lookup 为 FALSE（或 0）表示精确匹配；为 TRUE 时是近似匹配且要求查找列升序排列。VLOOKUP 本身不区分大小写，也不能从右向左查找（需要 INDEX+MATCH 或 XLOOKUP）。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "Excel",
+      "查找函数"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-data-analyst-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "某电商数据中用户消费金额呈严重右偏分布（少数用户消费极高），要描述“典型用户”的消费水平，最合适的统计量是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "中位数"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "算术平均数"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "最大值"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "标准差"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“数据分析师训练 核心控制器与数据校验机制”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "右偏分布中，极端高值会把平均数拉高，使其远离大多数用户的真实水平；中位数对极端值稳健，更能代表典型用户。标准差衡量离散程度而非集中趋势，最大值只是极端个案。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "统计基础",
+      "描述统计"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-data-analyst-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "SQL 中 LEFT JOIN 与 INNER JOIN 的区别，下列说法正确的是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "LEFT JOIN 保留左表全部行，右表无匹配时相应列填 NULL；INNER JOIN 只保留两表都匹配的行"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "LEFT JOIN 只返回左表有而右表没有的行"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "INNER JOIN 会保留两表的全部行"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "两者结果行数一定相同，只是列顺序不同"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“数据分析师训练 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "LEFT JOIN 以左表为基准，右表匹配不上时补 NULL；INNER JOIN 是两表的交集。B 描述的是 LEFT JOIN 后再加 WHERE 右表键 IS NULL 的反连接；C 描述的更接近 FULL OUTER JOIN。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "SQL",
+      "表连接"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-data-analyst-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "要展示 2024 年 1-12 月每月 GMV 的变化趋势，最合适的图表类型是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "折线图"
+      },
+      {
+        "key": "B",
+        "text": "饼图"
+      },
+      {
+        "key": "C",
+        "text": "散点图"
+      },
+      {
+        "key": "D",
+        "text": "雷达图"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "折线图擅长表现连续时间序列的趋势变化。饼图用于展示构成占比且类别不宜过多；散点图用于观察两个数值变量的相关关系；雷达图用于多维度对比，都不适合表达月度趋势。",
+    "tags": [
+      "可视化",
+      "图表选择"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "pandas 中要统计 DataFrame 每列的缺失值数量，最直接的写法是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "df.isnull().sum()"
+      },
+      {
+        "key": "B",
+        "text": "df.dropna().count()"
+      },
+      {
+        "key": "C",
+        "text": "df.fillna(0).sum()"
+      },
+      {
+        "key": "D",
+        "text": "df.null_count()"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "isnull() 返回与 df 同形状的布尔矩阵，sum() 沿列求和即得每列缺失数。dropna().count() 统计的是删除缺失行后的非空数量；fillna(0).sum() 是填充后对数值求和；pandas 没有 null_count() 方法（那是 polars 的 API）。",
+    "tags": [
+      "pandas",
+      "数据清洗"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "关于漏斗分析，下列场景最适合使用漏斗模型的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "分析用户从浏览商品→加入购物车→提交订单→完成支付各环节的转化率"
+      },
+      {
+        "key": "B",
+        "text": "比较不同城市的客单价差异"
+      },
+      {
+        "key": "C",
+        "text": "预测下季度的销售额"
+      },
+      {
+        "key": "D",
+        "text": "分析商品价格与销量的相关性"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "漏斗分析用于刻画用户在既定流程中逐步流失的情况，识别转化瓶颈环节。城市对比属于多维拆解，销售额预测属于时间序列建模，价格与销量关系属于相关性分析。",
+    "tags": [
+      "业务分析",
+      "漏斗分析"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "某 App 日活（DAU）环比下跌 15%，作为数据分析师，第一步最应该做的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "先确认数据口径与埋点上报是否正常，排除数据质量问题"
+      },
+      {
+        "key": "B",
+        "text": "立即建议市场部加大投放拉新"
+      },
+      {
+        "key": "C",
+        "text": "直接用机器学习模型预测未来 DAU"
+      },
+      {
+        "key": "D",
+        "text": "把统计周期改为月活以使数字更好看"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "异动分析的标准流程是先验证数据真实性（埋点故障、口径变更、上报延迟是常见的假异动原因），再做维度拆解（渠道、版本、地区、新老用户）定位原因，最后才是提出业务建议。跳过验证直接行动或修改口径掩盖问题都是错误做法。",
+    "tags": [
+      "业务分析",
+      "异动归因"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-data-analyst-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "用窗口函数 ROW_NUMBER()、RANK()、DENSE_RANK() 分别对成绩 95、90、90、85 降序排名，三者给 85 分的名次分别是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "4、4、3"
+      },
+      {
+        "key": "B",
+        "text": "4、3、3"
+      },
+      {
+        "key": "C",
+        "text": "3、4、4"
+      },
+      {
+        "key": "D",
+        "text": "4、4、4"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "ROW_NUMBER 严格连续编号：1、2、3、4，85 分排第 4；RANK 并列后跳号：1、2、2、4，85 分排第 4；DENSE_RANK 并列后不跳号：1、2、2、3，85 分排第 3。所以答案是 4、4、3。",
+    "tags": [
+      "SQL",
+      "窗口函数"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-data-analyst-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "pandas 执行 df.groupby('city')['amount'].agg(['mean', 'sum']) 的结果是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "以 city 为索引、包含 mean 和 sum 两列的 DataFrame"
+      },
+      {
+        "key": "B",
+        "text": "一个标量，表示所有城市金额的均值与总和之积"
+      },
+      {
+        "key": "C",
+        "text": "报错，agg 不能同时传多个函数"
+      },
+      {
+        "key": "D",
+        "text": "与原 df 同样行数的 DataFrame（类似 transform 的效果）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "agg 传入函数列表时，会对每个分组分别计算各函数，返回以分组键为索引、各聚合函数为列的 DataFrame。保持原行数并把结果广播回每行的是 transform 而不是 agg。",
+    "tags": [
+      "pandas",
+      "分组聚合"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-data-analyst-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "关于 RFM 用户分层模型，三个字母分别代表什么？",
+    "options": [
+      {
+        "key": "A",
+        "text": "最近一次消费时间（Recency）、消费频率（Frequency）、消费金额（Monetary）"
+      },
+      {
+        "key": "B",
+        "text": "留存率（Retention）、频率（Frequency）、会员等级（Membership）"
+      },
+      {
+        "key": "C",
+        "text": "收入（Revenue）、流量（Flow）、市场份额（Market share）"
+      },
+      {
+        "key": "D",
+        "text": "评分（Rating）、反馈（Feedback）、动机（Motivation）"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "RFM 模型通过最近一次消费（Recency）、消费频率（Frequency）、消费金额（Monetary）三个维度对用户打分分层，常用于识别高价值用户、流失预警用户等，是用户运营分析的经典模型。",
+    "tags": [
+      "业务分析",
+      "用户分层"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "A/B 实验结果显示新版按钮点击率提升 2%，p 值为 0.03（显著性水平 α=0.05），正确的解读是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "在原假设（无差异）成立的前提下，观察到当前或更极端差异的概率约为 3%，结果具有统计显著性"
+      },
+      {
+        "key": "B",
+        "text": "新版比旧版好的概率是 97%"
+      },
+      {
+        "key": "C",
+        "text": "该提升有 3% 的概率是真实的"
+      },
+      {
+        "key": "D",
+        "text": "实验样本量一定不够，需要重新实验"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "p 值是在原假设为真时，出现当前或更极端数据的概率，p=0.03 < 0.05 故拒绝原假设。p 值不是“备择假设为真的概率”，B、C 都是常见误读；p 值大小与样本量是否充足没有直接对应关系。",
+    "tags": [
+      "统计基础",
+      "AB实验"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-data-analyst-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "orders 表含 user_id, order_id, created_at，下列 SQL 中能正确取出每个用户最近一笔订单完整信息的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SELECT * FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY created_at DESC) AS rn FROM orders) t WHERE rn = 1"
+      },
+      {
+        "key": "B",
+        "text": "SELECT user_id, MAX(created_at), order_id FROM orders GROUP BY user_id"
+      },
+      {
+        "key": "C",
+        "text": "SELECT DISTINCT user_id, order_id FROM orders ORDER BY created_at DESC"
+      },
+      {
+        "key": "D",
+        "text": "SELECT * FROM orders WHERE created_at = MAX(created_at)"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "按 user_id 分区、按时间倒序编号后取 rn=1 是取“组内最新一条”的标准写法。B 中 order_id 既不在 GROUP BY 也不在聚合函数中，标准 SQL 会报错（MySQL 非严格模式下返回不确定值）；C 的 DISTINCT 不能按用户去重取最新；D 中 WHERE 里不能直接使用聚合函数。",
+    "tags": [
+      "SQL",
+      "窗口函数"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-data-analyst-c-2",
     "knowledge_points": [],
     "estimated_time": 5
   },
   {
-    "id": "mod-data-analyst-q-6",
-    "slug": "question-course-3-7",
-    "type": "single",
-    "stem": "在学习 [数据分析师训练] 的过程里，关于“数据分析师训练 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
+    "id": "mod-data-analyst-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "以下哪些属于数据清洗阶段的常见工作？（多选）",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "处理缺失值（删除、填充或标记）"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "识别并处理重复记录"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "统一日期、金额等字段的格式与单位"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "为汇报美化 PPT 配色方案"
       }
     ],
     "answer": [
-      "0"
+      "A",
+      "B",
+      "C"
     ],
-    "explanation": "关于“数据分析师训练 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 数据分析师训练 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "数据清洗围绕提升数据质量展开：缺失值处理、去重、格式与单位标准化、异常值处理等都是核心内容。PPT 配色属于结果呈现环节，不是数据清洗工作。",
     "tags": [
-      "数据分析师训练",
-      "基础考点"
+      "数据清洗"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-data-analyst-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "搭建电商 GMV 指标体系时，下列哪些做法是正确的？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "明确 GMV 的统计口径，例如是否包含退款单、优惠券抵扣部分"
+      },
+      {
+        "key": "B",
+        "text": "将 GMV 拆解为 流量 × 转化率 × 客单价，便于定位波动来源"
+      },
+      {
+        "key": "C",
+        "text": "为北极星指标搭配过程指标和护栏指标，防止单一指标被过度优化"
+      },
+      {
+        "key": "D",
+        "text": "尽量多地罗列上百个指标，指标越多说明体系越完善"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "指标体系建设强调口径清晰、可拆解、有层次（北极星指标+过程指标+护栏指标）。指标数量并非越多越好，冗余指标会稀释关注度、增加维护成本，应围绕业务目标精简设计。",
+    "tags": [
+      "指标体系",
+      "业务分析"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-data-analyst-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-data-analyst-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于 pandas 的 merge 操作，下列说法正确的有？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "how 参数支持 inner、left、right、outer 等连接方式"
+      },
+      {
+        "key": "B",
+        "text": "当连接键在两侧都存在重复值时，结果行数可能远多于任一原表（笛卡尔式膨胀）"
+      },
+      {
+        "key": "C",
+        "text": "两表存在同名非键列时，默认会自动加 _x、_y 后缀区分"
+      },
+      {
+        "key": "D",
+        "text": "merge 只能按索引连接，不能按普通列连接"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "merge 默认按同名列连接，也可用 on/left_on/right_on 指定列，或 left_index/right_index 按索引连接，D 错误。键重复导致多对多连接时结果会成倍膨胀，这是实际工作中数据核对不平的常见原因；同名非键列默认加 _x/_y 后缀（可用 suffixes 自定义）。",
+    "tags": [
+      "pandas",
+      "数据合并"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-data-analyst-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "数据可视化中，下列哪些属于容易误导读者的做法？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "柱状图 Y 轴不从 0 开始，放大微小差异"
+      },
+      {
+        "key": "B",
+        "text": "用面积（二维图形）表示只有一维变化的数量，视觉差异被平方放大"
+      },
+      {
+        "key": "C",
+        "text": "只截取对结论有利的时间区间展示趋势"
+      },
+      {
+        "key": "D",
+        "text": "在图表中标注数据来源和统计口径"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "截断 Y 轴、用面积/体积编码一维数据、选择性截取时间窗口都是经典的图表误导手法。标注数据来源与口径恰恰是提升图表可信度的规范做法。",
+    "tags": [
+      "可视化",
+      "数据伦理"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-data-analyst-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "SQL 中 COUNT(*) 统计所有行数（包括各列全为 NULL 的行），而 COUNT(col) 只统计 col 列非 NULL 的行数。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。COUNT(*) 按行计数，与 NULL 无关；COUNT(col) 会跳过 col 为 NULL 的行。两者结果不同往往提示该列存在缺失值，这也是排查数据质量的常用技巧。",
+    "tags": [
+      "SQL",
+      "聚合函数"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "两个变量的相关系数高达 0.9，说明其中一个变量的变化是另一个变量变化的原因。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。相关不等于因果。高相关可能源于共同的混杂因素（如冰淇淋销量与溺水人数都受气温驱动）、反向因果或纯属巧合。确认因果关系需要随机对照实验（A/B 测试）或因果推断方法。",
+    "tags": [
+      "统计基础",
+      "因果推断"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "在 pandas 中，对包含 NaN 的数值列执行 mean() 时，默认会把 NaN 当作 0 参与计算。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。pandas 的聚合函数默认 skipna=True，即直接跳过 NaN，分母也不包含这些缺失值；这与“把 NaN 当 0”得到的结果完全不同。若确实要把缺失当 0 计算，需要先 fillna(0)。",
+    "tags": [
+      "pandas",
+      "缺失值"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "留存率分析中，“次日留存率”通常指某日新增（或活跃）用户中，在次日再次活跃的用户占比。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。次日留存 = 基准日之后第 1 天仍活跃的用户数 ÷ 基准日的用户基数。做留存分析时要固定同期群（cohort），并明确基数是新增用户还是活跃用户，口径不同结果差异很大。",
+    "tags": [
+      "业务分析",
+      "留存分析"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "SQL 中用于去除查询结果重复行的关键字是什么？（写出关键字）",
+    "options": [],
+    "answer": [
+      "DISTINCT|distinct|SELECT DISTINCT"
+    ],
+    "explanation": "DISTINCT 写在 SELECT 之后，对选出的列组合去重，例如 SELECT DISTINCT city FROM orders。注意 DISTINCT 作用于整个选择列表的组合，而非仅紧跟其后的第一列。",
+    "tags": [
+      "SQL"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-data-analyst-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "pandas 中用于读取 CSV 文件为 DataFrame 的函数名是什么？（写出函数名）",
+    "options": [],
+    "answer": [
+      "read_csv|pd.read_csv|pandas.read_csv"
+    ],
+    "explanation": "pd.read_csv() 是最常用的数据读取函数，支持 sep 指定分隔符、encoding 指定编码（中文常用 utf-8 或 gbk）、dtype 指定列类型、parse_dates 解析日期等参数。",
+    "tags": [
+      "pandas",
+      "数据读取"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [],
+    "estimated_time": 1
   }
 ]

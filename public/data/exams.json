@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-data-analyst-exam-1",
-    "slug": "final-exam",
-    "title": "数据分析师训练 核心期末综合自测",
-    "summary": "全面检验您对 数据分析师训练 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "数据分析基础入门测验",
+    "summary": "覆盖 SQL 基础查询、pandas 入门、Excel 查找函数与描述统计的基础自测，适合刚学完基础课程的学习者。",
     "difficulty": "easy",
     "questionIds": [
       "mod-data-analyst-q-1",
@@ -11,21 +11,55 @@
       "mod-data-analyst-q-3",
       "mod-data-analyst-q-4",
       "mod-data-analyst-q-5",
-      "mod-data-analyst-q-6"
+      "mod-data-analyst-q-6",
+      "mod-data-analyst-q-7",
+      "mod-data-analyst-q-19",
+      "mod-data-analyst-q-23",
+      "mod-data-analyst-q-24"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 20,
     "passingScore": 60
   },
   {
     "id": "mod-data-analyst-exam-2",
-    "slug": "basic-exam",
-    "title": "数据分析师训练 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "数据分析进阶强化测验",
+    "summary": "聚焦窗口函数、分组聚合、AB 实验解读、指标体系与数据合并等进阶考点，检验分析方法的实战掌握程度。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-data-analyst-q-1",
-      "mod-data-analyst-q-2",
-      "mod-data-analyst-q-3"
+      "mod-data-analyst-q-9",
+      "mod-data-analyst-q-10",
+      "mod-data-analyst-q-11",
+      "mod-data-analyst-q-12",
+      "mod-data-analyst-q-13",
+      "mod-data-analyst-q-16",
+      "mod-data-analyst-q-17",
+      "mod-data-analyst-q-20",
+      "mod-data-analyst-q-21",
+      "mod-data-analyst-q-22"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-data-analyst-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "数据分析综合模拟考试",
+    "summary": "综合 SQL、pandas、统计、可视化与业务分析全链路知识的模拟大考，含高难度窗口函数取数题，接近面试笔试难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-data-analyst-q-5",
+      "mod-data-analyst-q-8",
+      "mod-data-analyst-q-9",
+      "mod-data-analyst-q-10",
+      "mod-data-analyst-q-13",
+      "mod-data-analyst-q-14",
+      "mod-data-analyst-q-15",
+      "mod-data-analyst-q-17",
+      "mod-data-analyst-q-18",
+      "mod-data-analyst-q-20",
+      "mod-data-analyst-q-22",
+      "mod-data-analyst-q-23"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
