@@ -5,11 +5,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001797",
-      "da-q-000542",
-      "da-q-002866"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -29,11 +25,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000752",
-      "da-q-002301",
-      "da-q-000979"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -53,11 +45,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000935",
-      "da-q-002688",
-      "da-q-002298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -77,11 +65,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001576",
-      "da-q-002236",
-      "da-q-002220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -101,11 +85,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000334",
-      "da-q-002989",
-      "da-q-000807"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -125,11 +105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001557",
-      "da-q-001867",
-      "da-q-002292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -149,11 +125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002900",
-      "da-q-002594",
-      "da-q-001148"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -173,11 +145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000796",
-      "da-q-000394",
-      "da-q-001238"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -197,11 +165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001091",
-      "da-q-001758",
-      "da-q-000457"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -221,11 +185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002008",
-      "da-q-000847",
-      "da-q-002834"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -245,11 +205,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002022",
-      "da-q-001924",
-      "da-q-000371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -269,11 +225,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002507",
-      "da-q-000313",
-      "da-q-001138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -293,11 +245,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002130",
-      "da-q-002212",
-      "da-q-000094"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -317,11 +265,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002531",
-      "da-q-000139",
-      "da-q-000250"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -341,11 +285,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002950",
-      "da-q-001008",
-      "da-q-000643"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -365,11 +305,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000593",
-      "da-q-000189",
-      "da-q-001155"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -389,11 +325,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000801",
-      "da-q-002621",
-      "da-q-002404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -413,11 +345,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001432",
-      "da-q-000049",
-      "da-q-002371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -437,11 +365,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002189",
-      "da-q-002130",
-      "da-q-000032"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -461,11 +385,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000580",
-      "da-q-001760",
-      "da-q-000265"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -485,11 +405,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002301",
-      "da-q-000630",
-      "da-q-000267"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -509,11 +425,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002638",
-      "da-q-000872",
-      "da-q-001385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -533,11 +445,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000735",
-      "da-q-000709",
-      "da-q-001789"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -557,11 +465,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001383",
-      "da-q-000950",
-      "da-q-000065"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -581,11 +485,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002109",
-      "da-q-000148",
-      "da-q-001989"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -605,11 +505,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001585",
-      "da-q-002184",
-      "da-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -629,11 +525,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000445",
-      "da-q-000902",
-      "da-q-000379"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -653,11 +545,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001411",
-      "da-q-001198",
-      "da-q-000776"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -677,11 +565,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001900",
-      "da-q-002210",
-      "da-q-000754"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -701,11 +585,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001474",
-      "da-q-000430",
-      "da-q-002110"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -725,11 +605,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000190",
-      "da-q-002104",
-      "da-q-001266"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -749,11 +625,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001412",
-      "da-q-002868",
-      "da-q-001711"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -773,11 +645,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002847",
-      "da-q-000710",
-      "da-q-002277"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -797,11 +665,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001515",
-      "da-q-000590",
-      "da-q-000200"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -821,11 +685,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000858",
-      "da-q-000414",
-      "da-q-001223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -845,11 +705,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001291",
-      "da-q-001988",
-      "da-q-002229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -869,11 +725,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001154",
-      "da-q-001657",
-      "da-q-000733"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -893,11 +745,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001618",
-      "da-q-000497",
-      "da-q-000235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -917,11 +765,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001082",
-      "da-q-000656",
-      "da-q-001192"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -941,11 +785,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001520",
-      "da-q-001054",
-      "da-q-002449"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -965,11 +805,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001851",
-      "da-q-001883",
-      "da-q-000173"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -989,11 +825,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000779",
-      "da-q-000475",
-      "da-q-001704"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000497",
-      "da-q-002305",
-      "da-q-001707"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001877",
-      "da-q-000573",
-      "da-q-000950"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001535",
-      "da-q-002427",
-      "da-q-000221"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000544",
-      "da-q-001438",
-      "da-q-001006"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001096",
-      "da-q-001551",
-      "da-q-002973"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000643",
-      "da-q-002833",
-      "da-q-001316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000886",
-      "da-q-000152",
-      "da-q-001591"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000243",
-      "da-q-002925",
-      "da-q-002132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000600",
-      "da-q-001124",
-      "da-q-002542"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001154",
-      "da-q-001004",
-      "da-q-000311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000480",
-      "da-q-000450",
-      "da-q-000723"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000946",
-      "da-q-002039",
-      "da-q-002728"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000669",
-      "da-q-002501",
-      "da-q-001150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002033",
-      "da-q-002730",
-      "da-q-000461"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000406",
-      "da-q-001882",
-      "da-q-002596"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002935",
-      "da-q-000894",
-      "da-q-002916"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002096",
-      "da-q-002449",
-      "da-q-001975"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000692",
-      "da-q-000821",
-      "da-q-002580"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000975",
-      "da-q-000816",
-      "da-q-002495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001210",
-      "da-q-000957",
-      "da-q-000272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002555",
-      "da-q-000656",
-      "da-q-002220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002950",
-      "da-q-002323",
-      "da-q-001433"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002630",
-      "da-q-000870",
-      "da-q-002081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002400",
-      "da-q-000068",
-      "da-q-002132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001087",
-      "da-q-002127",
-      "da-q-002017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000308",
-      "da-q-001537",
-      "da-q-001813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001168",
-      "da-q-000929",
-      "da-q-002724"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000573",
-      "da-q-002846",
-      "da-q-001077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001194",
-      "da-q-001167",
-      "da-q-002935"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-002068",
-      "da-q-002315",
-      "da-q-001084"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001117",
-      "da-q-002949",
-      "da-q-001004"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000296",
-      "da-q-002482",
-      "da-q-001110"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001085",
-      "da-q-000194",
-      "da-q-002357"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001653",
-      "da-q-001280",
-      "da-q-002628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001864",
-      "da-q-002128",
-      "da-q-000991"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001023",
-      "da-q-001067",
-      "da-q-000293"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-001552",
-      "da-q-002420",
-      "da-q-001502"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "da-q-000547",
-      "da-q-001582",
-      "da-q-002304"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001248",
-      "da-q-000949",
-      "da-q-002366"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002931",
-      "da-q-002212",
-      "da-q-002538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001512",
-      "da-q-001383",
-      "da-q-001193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002533",
-      "da-q-001533",
-      "da-q-002154"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000047",
-      "da-q-001147",
-      "da-q-000791"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000793",
-      "da-q-000921",
-      "da-q-000052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001406",
-      "da-q-000477",
-      "da-q-000835"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001333",
-      "da-q-002380",
-      "da-q-001117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000239",
-      "da-q-000960",
-      "da-q-000005"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001289",
-      "da-q-002276",
-      "da-q-002855"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001601",
-      "da-q-002650",
-      "da-q-000545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001506",
-      "da-q-000202",
-      "da-q-002912"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001045",
-      "da-q-002822",
-      "da-q-001372"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001039",
-      "da-q-001781",
-      "da-q-001330"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002951",
-      "da-q-000990",
-      "da-q-002705"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000121",
-      "da-q-001842",
-      "da-q-000915"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002861",
-      "da-q-000734",
-      "da-q-002508"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000869",
-      "da-q-001803",
-      "da-q-002844"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000726",
-      "da-q-000852",
-      "da-q-001411"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000208",
-      "da-q-002413",
-      "da-q-002358"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000447",
-      "da-q-001634",
-      "da-q-000491"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001432",
-      "da-q-001009",
-      "da-q-001282"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002193",
-      "da-q-000064",
-      "da-q-001115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002389",
-      "da-q-000154",
-      "da-q-001010"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000561",
-      "da-q-002350",
-      "da-q-001174"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001463",
-      "da-q-002373",
-      "da-q-000255"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000116",
-      "da-q-001447",
-      "da-q-001703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001041",
-      "da-q-000672",
-      "da-q-002581"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002284",
-      "da-q-000255",
-      "da-q-000671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000563",
-      "da-q-000318",
-      "da-q-000305"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000927",
-      "da-q-000001",
-      "da-q-000796"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001100",
-      "da-q-002109",
-      "da-q-000223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000998",
-      "da-q-000735",
-      "da-q-002250"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002543",
-      "da-q-000525",
-      "da-q-000829"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000070",
-      "da-q-002663",
-      "da-q-002955"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000139",
-      "da-q-002140",
-      "da-q-002116"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002280",
-      "da-q-002885",
-      "da-q-000095"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001917",
-      "da-q-001747",
-      "da-q-001681"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002230",
-      "da-q-000687",
-      "da-q-001598"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001943",
-      "da-q-001915",
-      "da-q-001469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001099",
-      "da-q-002475",
-      "da-q-002103"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001117",
-      "da-q-001903",
-      "da-q-000486"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000481",
-      "da-q-002935",
-      "da-q-002487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000998",
-      "da-q-000485",
-      "da-q-000452"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002754",
-      "da-q-001966",
-      "da-q-002988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002848",
-      "da-q-002672",
-      "da-q-002781"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001617",
-      "da-q-002875",
-      "da-q-002428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000850",
-      "da-q-001606",
-      "da-q-000237"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000268",
-      "da-q-002032",
-      "da-q-002772"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000306",
-      "da-q-001306",
-      "da-q-001039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002782",
-      "da-q-002552",
-      "da-q-001594"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000680",
-      "da-q-001018",
-      "da-q-000636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000347",
-      "da-q-002827",
-      "da-q-001428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001580",
-      "da-q-000459",
-      "da-q-000061"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002462",
-      "da-q-002723",
-      "da-q-000086"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000263",
-      "da-q-001327",
-      "da-q-002490"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001144",
-      "da-q-001048",
-      "da-q-001906"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002375",
-      "da-q-002049",
-      "da-q-001235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001427",
-      "da-q-001530",
-      "da-q-002665"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002354",
-      "da-q-001592",
-      "da-q-002225"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002257",
-      "da-q-000110",
-      "da-q-001657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001526",
-      "da-q-000244",
-      "da-q-000771"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002313",
-      "da-q-000477",
-      "da-q-000492"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002238",
-      "da-q-001143",
-      "da-q-002495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000551",
-      "da-q-001299",
-      "da-q-002188"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000454",
-      "da-q-000027",
-      "da-q-000597"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001437",
-      "da-q-002910",
-      "da-q-002526"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002431",
-      "da-q-002620",
-      "da-q-001547"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001100",
-      "da-q-002227",
-      "da-q-001258"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001708",
-      "da-q-000863",
-      "da-q-002730"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-002426",
-      "da-q-002062",
-      "da-q-002817"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001744",
-      "da-q-000873",
-      "da-q-000633"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000682",
-      "da-q-000611",
-      "da-q-000355"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001188",
-      "da-q-002473",
-      "da-q-002257"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000080",
-      "da-q-002599",
-      "da-q-001453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000129",
-      "da-q-001997",
-      "da-q-002862"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001264",
-      "da-q-001134",
-      "da-q-001010"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-000482",
-      "da-q-000326",
-      "da-q-002156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001334",
-      "da-q-000851",
-      "da-q-001540"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "medium",
     "duration": 60,
-    "relatedQuestionIds": [
-      "da-q-001657",
-      "da-q-001086",
-      "da-q-000796"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000443",
-      "da-q-002448",
-      "da-q-001333"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000080",
-      "da-q-002218",
-      "da-q-000872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001570",
-      "da-q-000012",
-      "da-q-000434"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002129",
-      "da-q-000272",
-      "da-q-002768"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000135",
-      "da-q-002681",
-      "da-q-001932"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002850",
-      "da-q-002332",
-      "da-q-002348"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001690",
-      "da-q-001393",
-      "da-q-002838"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002851",
-      "da-q-001962",
-      "da-q-000837"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001950",
-      "da-q-000540",
-      "da-q-000481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002537",
-      "da-q-001695",
-      "da-q-001454"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002426",
-      "da-q-001955",
-      "da-q-000198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002230",
-      "da-q-001799",
-      "da-q-001421"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002994",
-      "da-q-002177",
-      "da-q-001869"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001241",
-      "da-q-000558",
-      "da-q-002729"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000593",
-      "da-q-002599",
-      "da-q-000021"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000953",
-      "da-q-001517",
-      "da-q-002293"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001234",
-      "da-q-002838",
-      "da-q-000167"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000793",
-      "da-q-000985",
-      "da-q-002131"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000508",
-      "da-q-001446",
-      "da-q-000272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001112",
-      "da-q-000243",
-      "da-q-001087"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002395",
-      "da-q-001872",
-      "da-q-000400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001535",
-      "da-q-001873",
-      "da-q-002816"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001739",
-      "da-q-000159",
-      "da-q-001562"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001414",
-      "da-q-000144",
-      "da-q-001803"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001029",
-      "da-q-001619",
-      "da-q-002093"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001285",
-      "da-q-000434",
-      "da-q-002242"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000780",
-      "da-q-001853",
-      "da-q-001699"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001950",
-      "da-q-000167",
-      "da-q-000961"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001791",
-      "da-q-002031",
-      "da-q-002671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002112",
-      "da-q-000991",
-      "da-q-002846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002766",
-      "da-q-002621",
-      "da-q-000260"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001308",
-      "da-q-001126",
-      "da-q-000123"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002981",
-      "da-q-001291",
-      "da-q-002772"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002438",
-      "da-q-002356",
-      "da-q-002753"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002755",
-      "da-q-001991",
-      "da-q-000995"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002319",
-      "da-q-000328",
-      "da-q-000834"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001295",
-      "da-q-000964",
-      "da-q-002284"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001972",
-      "da-q-000501",
-      "da-q-001753"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000516",
-      "da-q-001461",
-      "da-q-002479"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002598",
-      "da-q-000755",
-      "da-q-000091"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001701",
-      "da-q-000275",
-      "da-q-000701"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002680",
-      "da-q-002433",
-      "da-q-001999"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002520",
-      "da-q-002921",
-      "da-q-001570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002611",
-      "da-q-000342",
-      "da-q-001265"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001193",
-      "da-q-001333",
-      "da-q-000918"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002150",
-      "da-q-002291",
-      "da-q-001114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000137",
-      "da-q-000382",
-      "da-q-002665"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001211",
-      "da-q-000276",
-      "da-q-000675"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000694",
-      "da-q-001866",
-      "da-q-001451"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000789",
-      "da-q-001399",
-      "da-q-000856"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001955",
-      "da-q-002986",
-      "da-q-001080"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000081",
-      "da-q-001896",
-      "da-q-000375"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001799",
-      "da-q-002632",
-      "da-q-002909"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000201",
-      "da-q-000621",
-      "da-q-001843"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001957",
-      "da-q-001084",
-      "da-q-000248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000070",
-      "da-q-001854",
-      "da-q-002932"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002701",
-      "da-q-001410",
-      "da-q-002338"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001449",
-      "da-q-000769",
-      "da-q-002044"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001543",
-      "da-q-000861",
-      "da-q-002400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001240",
-      "da-q-000227",
-      "da-q-000428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002387",
-      "da-q-000051",
-      "da-q-001786"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000168",
-      "da-q-001633",
-      "da-q-002410"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001037",
-      "da-q-002904",
-      "da-q-000655"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001300",
-      "da-q-000310",
-      "da-q-002054"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001321",
-      "da-q-000441",
-      "da-q-001195"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002833",
-      "da-q-002490",
-      "da-q-001576"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001378",
-      "da-q-000875",
-      "da-q-001882"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002696",
-      "da-q-002295",
-      "da-q-000631"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000531",
-      "da-q-002244",
-      "da-q-002054"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002814",
-      "da-q-002137",
-      "da-q-001629"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001472",
-      "da-q-000318",
-      "da-q-001424"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001227",
-      "da-q-001037",
-      "da-q-002110"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000628",
-      "da-q-000958",
-      "da-q-001002"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000227",
-      "da-q-002500",
-      "da-q-001339"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000779",
-      "da-q-002750",
-      "da-q-002123"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过AB测试分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001508",
-      "da-q-000670",
-      "da-q-000272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "AB测试分析"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过内容平台数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000538",
-      "da-q-000089",
-      "da-q-001910"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "内容平台数据分析"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过教育平台学习数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001435",
-      "da-q-001640",
-      "da-q-002019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "教育平台学习数据分析"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过课程完成率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000832",
-      "da-q-000126",
-      "da-q-000390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程完成率分析"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过客服工单数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002632",
-      "da-q-001405",
-      "da-q-002929"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "客服工单数据分析"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过网站访问数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000155",
-      "da-q-002515",
-      "da-q-000141"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网站访问数据分析"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过搜索关键词分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001001",
-      "da-q-002864",
-      "da-q-001640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索关键词分析"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过销售日报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002770",
-      "da-q-000978",
-      "da-q-000214"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "销售日报"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过经营月报掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002614",
-      "da-q-002683",
-      "da-q-000015"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "经营月报"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过数据看板设计掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001919",
-      "da-q-002500",
-      "da-q-000728"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据看板设计"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过SQL查询案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002648",
-      "da-q-001352",
-      "da-q-000870"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SQL查询案例"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过pandas清洗案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002692",
-      "da-q-001179",
-      "da-q-002078"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "pandas清洗案例"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过matplotlib可视化案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000352",
-      "da-q-002601",
-      "da-q-000620"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "matplotlib可视化案例"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过数据分析报告案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-001085",
-      "da-q-001994",
-      "da-q-000316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析报告案例"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过数据分析师面试案例掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000155",
-      "da-q-000496",
-      "da-q-001739"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据分析师面试案例"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过电商销售数据分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002365",
-      "da-q-001366",
-      "da-q-002498"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "电商销售数据分析"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过用户增长分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002820",
-      "da-q-002394",
-      "da-q-001868"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户增长分析"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过用户留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002754",
-      "da-q-001478",
-      "da-q-001902"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户留存分析"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过活动效果分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000769",
-      "da-q-000899",
-      "da-q-000383"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "活动效果分析"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过商品转化率分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002397",
-      "da-q-001154",
-      "da-q-001474"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "商品转化率分析"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过订单数据清洗掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002093",
-      "da-q-002963",
-      "da-q-002254"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "订单数据清洗"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过用户分层分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-002347",
-      "da-q-002304",
-      "da-q-001244"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户分层分析"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过RFM模型掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000595",
-      "da-q-002838",
-      "da-q-000934"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "RFM模型"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过漏斗分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000738",
-      "da-q-000767",
-      "da-q-002908"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "漏斗分析"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过Cohort留存分析掌握数据分析技能",
     "difficulty": "hard",
     "duration": 120,
-    "relatedQuestionIds": [
-      "da-q-000147",
-      "da-q-000418",
-      "da-q-001432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Cohort留存分析"
     ],
