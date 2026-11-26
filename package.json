@@ -2,7 +2,7 @@
   "name": "openskill-module-data-analyst",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向数据分析岗位的Excel、SQL、Python、pandas、数据清洗、可视化、指标体系、业务分析、项目作品集与面试训练",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -1,71 +1,63 @@
 [
   {
     "id": "mod-data-analyst-c-1",
-    "title": "数据分析师训练 架构原理与初始化",
+    "title": "SQL 分组与表连接 / 窗口函数的排序与分组",
     "slug": "course-1",
-    "summary": "深度探索 数据分析师训练 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖SQL、分组聚合、表连接、窗口函数。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-data-analyst-l-1",
       "mod-data-analyst-l-2"
     ],
     "tags": [
-      "数据分析",
       "SQL",
-      "Python",
-      "pandas",
-      "Excel",
-      "可视化",
-      "业务分析",
-      "面试"
+      "分组聚合",
+      "表连接",
+      "窗口函数"
     ]
   },
   {
     "id": "mod-data-analyst-c-2",
-    "title": "数据分析师训练 核心机制与开发实战",
+    "title": "pandas 索引与缺失值 / 读懂统计量与实验设计",
     "slug": "course-2",
-    "summary": "掌握 数据分析师训练 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖pandas、索引、缺失值、统计基础、描述统计、AB实验。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-data-analyst-l-3",
       "mod-data-analyst-l-4"
     ],
     "tags": [
-      "数据分析",
-      "SQL",
-      "Python",
       "pandas",
-      "Excel",
-      "可视化",
-      "业务分析",
-      "面试"
+      "索引",
+      "缺失值",
+      "统计基础",
+      "描述统计",
+      "AB实验"
     ]
   },
   {
     "id": "mod-data-analyst-c-3",
-    "title": "数据分析师训练 高级优化与生产部署",
+    "title": "图表选择与展示偏差 / 漏斗与留存指标",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖可视化、图表选择、数据伦理、业务分析、漏斗分析、留存分析。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-data-analyst-l-5",
       "mod-data-analyst-l-6"
     ],
     "tags": [
-      "数据分析",
-      "SQL",
-      "Python",
-      "pandas",
-      "Excel",
       "可视化",
+      "图表选择",
+      "数据伦理",
       "业务分析",
-      "面试"
+      "漏斗分析",
+      "留存分析"
     ]
   }
 ]

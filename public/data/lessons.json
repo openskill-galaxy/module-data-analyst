@@ -3,66 +3,101 @@
     "id": "mod-data-analyst-l-1",
     "courseId": "mod-data-analyst-c-1",
     "order": 1,
-    "title": "数据分析师训练 环境依赖搭建与运行机制",
+    "title": "SQL 分组与表连接",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 数据分析师训练 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括SQL、分组聚合、表连接。",
+    "contentMarkdown": "## 例题1 · 分组聚合\n\n在 SQL 中，要统计每个城市的订单数量并只保留订单数大于 100 的城市，正确的写法是？\n\n- A. SELECT city, COUNT(*) FROM orders GROUP BY city HAVING COUNT(*) > 100\n- B. SELECT city, COUNT(*) FROM orders WHERE COUNT(*) > 100 GROUP BY city\n- C. SELECT city, COUNT(*) FROM orders GROUP BY city WHERE COUNT(*) > 100\n- D. SELECT city, COUNT(*) > 100 FROM orders GROUP BY city\n\n**参考答案**　A\n\n对聚合结果进行过滤必须使用 HAVING 子句，且要写在 GROUP BY 之后。WHERE 在分组前执行，不能引用聚合函数，因此 B、C 都会报错；D 只是把布尔表达式当作列输出，并不能过滤城市。\n\n## 例题2 · 表连接\n\nSQL 中 LEFT JOIN 与 INNER JOIN 的区别，下列说法正确的是？\n\n- A. LEFT JOIN 保留左表全部行，右表无匹配时相应列填 NULL；INNER JOIN 只保留两表都匹配的行\n- B. LEFT JOIN 只返回左表有而右表没有的行\n- C. INNER JOIN 会保留两表的全部行\n- D. 两者结果行数一定相同，只是列顺序不同\n\n**参考答案**　A\n\nLEFT JOIN 以左表为基准，右表匹配不上时补 NULL；INNER JOIN 是两表的交集。B 描述的是 LEFT JOIN 后再加 WHERE 右表键 IS NULL 的反连接；C 描述的更接近 FULL OUTER JOIN。",
+    "knowledgePoints": [
+      "da-kp-0050"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-1",
+      "mod-data-analyst-q-5"
+    ]
   },
   {
     "id": "mod-data-analyst-l-2",
     "courseId": "mod-data-analyst-c-1",
     "order": 2,
-    "title": "数据分析师训练 配置文件覆盖与属性解析",
+    "title": "窗口函数的排序与分组",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 数据分析师训练 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括SQL、窗口函数。",
+    "contentMarkdown": "## 例题1 · 窗口函数\n\n用窗口函数 ROW_NUMBER()、RANK()、DENSE_RANK() 分别对成绩 95、90、90、85 降序排名，三者给 85 分的名次分别是？\n\n- A. 4、4、3\n- B. 4、3、3\n- C. 3、4、4\n- D. 4、4、4\n\n**参考答案**　A\n\nROW_NUMBER 严格连续编号：1、2、3、4，85 分排第 4；RANK 并列后跳号：1、2、2、4，85 分排第 4；DENSE_RANK 并列后不跳号：1、2、2、3，85 分排第 3。所以答案是 4、4、3。\n\n## 例题2 · 窗口函数\n\norders 表含 user_id, order_id, created_at，下列 SQL 中能正确取出每个用户最近一笔订单完整信息的是？\n\n- A. SELECT * FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY created_at DESC) AS rn FROM orders) t WHERE rn = 1\n- B. SELECT user_id, MAX(created_at), order_id FROM orders GROUP BY user_id\n- C. SELECT DISTINCT user_id, order_id FROM orders ORDER BY created_at DESC\n- D. SELECT * FROM orders WHERE created_at = MAX(created_at)\n\n**参考答案**　A\n\n按 user_id 分区、按时间倒序编号后取 rn=1 是取“组内最新一条”的标准写法。B 中 order_id 既不在 GROUP BY 也不在聚合函数中，标准 SQL 会报错（MySQL 非严格模式下返回不确定值）；C 的 DISTINCT 不能按用户去重取最新；D 中 WHERE 里不能直接使用聚合函数。",
+    "knowledgePoints": [
+      "da-kp-0029"
+    ],
+    "estimatedMinutes": 18,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-10",
+      "mod-data-analyst-q-14"
+    ]
   },
   {
     "id": "mod-data-analyst-l-3",
     "courseId": "mod-data-analyst-c-2",
     "order": 1,
-    "title": "数据分析师训练 API 接口规范与数据通信",
+    "title": "pandas 索引与缺失值",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 数据分析师训练 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括pandas、索引、缺失值。",
+    "contentMarkdown": "## 例题1 · 索引\n\npandas 中 df.loc 与 df.iloc 的核心区别是什么？\n\n- A. loc 按标签（索引名/列名）选取，iloc 按整数位置选取\n- B. loc 只能选行，iloc 只能选列\n- C. loc 返回副本，iloc 返回视图\n- D. 两者完全等价，只是写法不同\n\n**参考答案**　A\n\nloc 基于标签索引（且切片是闭区间），iloc 基于整数位置（切片是左闭右开）。两者都可以同时选取行和列；返回视图还是副本取决于内部数据布局，与 loc/iloc 本身无关。\n\n## 例题2 · 缺失值\n\n在 pandas 中，对包含 NaN 的数值列执行 mean() 时，默认会把 NaN 当作 0 参与计算。\n\n**参考答案**　错误\n\n错误。pandas 的聚合函数默认 skipna=True，即直接跳过 NaN，分母也不包含这些缺失值；这与“把 NaN 当 0”得到的结果完全不同。若确实要把缺失当 0 计算，需要先 fillna(0)。",
+    "knowledgePoints": [
+      "da-kp-0167"
+    ],
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-2",
+      "mod-data-analyst-q-21"
+    ]
   },
   {
     "id": "mod-data-analyst-l-4",
     "courseId": "mod-data-analyst-c-2",
     "order": 2,
-    "title": "数据分析师训练 核心控制器与数据校验机制",
+    "title": "读懂统计量与实验设计",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 数据分析师训练 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括统计基础、描述统计、AB实验。",
+    "contentMarkdown": "## 例题1 · 描述统计\n\n某电商数据中用户消费金额呈严重右偏分布（少数用户消费极高），要描述“典型用户”的消费水平，最合适的统计量是？\n\n- A. 中位数\n- B. 算术平均数\n- C. 最大值\n- D. 标准差\n\n**参考答案**　A\n\n右偏分布中，极端高值会把平均数拉高，使其远离大多数用户的真实水平；中位数对极端值稳健，更能代表典型用户。标准差衡量离散程度而非集中趋势，最大值只是极端个案。\n\n## 例题2 · AB实验\n\nA/B 实验结果显示新版按钮点击率提升 2%，p 值为 0.03（显著性水平 α=0.05），正确的解读是？\n\n- A. 在原假设（无差异）成立的前提下，观察到当前或更极端差异的概率约为 3%，结果具有统计显著性\n- B. 新版比旧版好的概率是 97%\n- C. 该提升有 3% 的概率是真实的\n- D. 实验样本量一定不够，需要重新实验\n\n**参考答案**　A\n\np 值是在原假设为真时，出现当前或更极端数据的概率，p=0.03 < 0.05 故拒绝原假设。p 值不是“备择假设为真的概率”，B、C 都是常见误读；p 值大小与样本量是否充足没有直接对应关系。",
+    "knowledgePoints": [
+      "da-kp-0070"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-4",
+      "mod-data-analyst-q-13"
+    ]
   },
   {
     "id": "mod-data-analyst-l-5",
     "courseId": "mod-data-analyst-c-3",
     "order": 1,
-    "title": "数据分析师训练 缓存优化与垃圾回收调优",
+    "title": "图表选择与展示偏差",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 数据分析师训练 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括可视化、图表选择、数据伦理。",
+    "contentMarkdown": "## 例题1 · 图表选择\n\n要展示 2024 年 1-12 月每月 GMV 的变化趋势，最合适的图表类型是？\n\n- A. 折线图\n- B. 饼图\n- C. 散点图\n- D. 雷达图\n\n**参考答案**　A\n\n折线图擅长表现连续时间序列的趋势变化。饼图用于展示构成占比且类别不宜过多；散点图用于观察两个数值变量的相关关系；雷达图用于多维度对比，都不适合表达月度趋势。\n\n## 例题2 · 数据伦理\n\n数据可视化中，下列哪些属于容易误导读者的做法？（多选）\n\n- A. 柱状图 Y 轴不从 0 开始，放大微小差异\n- B. 用面积（二维图形）表示只有一维变化的数量，视觉差异被平方放大\n- C. 只截取对结论有利的时间区间展示趋势\n- D. 在图表中标注数据来源和统计口径\n\n**参考答案**　A、B、C\n\n截断 Y 轴、用面积/体积编码一维数据、选择性截取时间窗口都是经典的图表误导手法。标注数据来源与口径恰恰是提升图表可信度的规范做法。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-6",
+      "mod-data-analyst-q-18"
+    ]
   },
   {
     "id": "mod-data-analyst-l-6",
     "courseId": "mod-data-analyst-c-3",
     "order": 2,
-    "title": "数据分析师训练 可观测性日志与分布式链路监控",
+    "title": "漏斗与留存指标",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 数据分析师训练 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `数据分析师训练` 的开发实践中，`数据分析师训练 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据分析师训练 生产实践示例\nconsole.log(\"Initializing 数据分析师训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括业务分析、漏斗分析、留存分析。",
+    "contentMarkdown": "## 例题1 · 漏斗分析\n\n关于漏斗分析，下列场景最适合使用漏斗模型的是？\n\n- A. 分析用户从浏览商品→加入购物车→提交订单→完成支付各环节的转化率\n- B. 比较不同城市的客单价差异\n- C. 预测下季度的销售额\n- D. 分析商品价格与销量的相关性\n\n**参考答案**　A\n\n漏斗分析用于刻画用户在既定流程中逐步流失的情况，识别转化瓶颈环节。城市对比属于多维拆解，销售额预测属于时间序列建模，价格与销量关系属于相关性分析。\n\n## 例题2 · 留存分析\n\n留存率分析中，“次日留存率”通常指某日新增（或活跃）用户中，在次日再次活跃的用户占比。\n\n**参考答案**　正确\n\n正确。次日留存 = 基准日之后第 1 天仍活跃的用户数 ÷ 基准日的用户基数。做留存分析时要固定同期群（cohort），并明确基数是新增用户还是活跃用户，口径不同结果差异很大。",
+    "knowledgePoints": [
+      "da-kp-0099",
+      "da-kp-0137"
+    ],
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-data-analyst-q-8",
+      "mod-data-analyst-q-22"
+    ]
   }
 ]

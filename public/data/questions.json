@@ -32,7 +32,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-data-analyst-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0050"
+    ],
     "estimated_time": 3
   },
   {
@@ -68,7 +70,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0167"
+    ],
     "estimated_time": 3
   },
   {
@@ -139,8 +143,10 @@
       "描述统计"
     ],
     "difficulty": "easy",
-    "chapter": "mod-data-analyst-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-data-analyst-c-2",
+    "knowledge_points": [
+      "da-kp-0070"
+    ],
     "estimated_time": 2
   },
   {
@@ -175,7 +181,7 @@
       "表连接"
     ],
     "difficulty": "easy",
-    "chapter": "mod-data-analyst-c-2",
+    "chapter": "mod-data-analyst-c-1",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -248,7 +254,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-data-analyst-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0011"
+    ],
     "estimated_time": 2
   },
   {
@@ -283,8 +291,10 @@
       "漏斗分析"
     ],
     "difficulty": "easy",
-    "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [
+      "da-kp-0099"
+    ],
     "estimated_time": 2
   },
   {
@@ -356,7 +366,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-data-analyst-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0029"
+    ],
     "estimated_time": 4
   },
   {
@@ -392,7 +404,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0050"
+    ],
     "estimated_time": 3
   },
   {
@@ -428,7 +442,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-data-analyst-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0100"
+    ],
     "estimated_time": 2
   },
   {
@@ -463,7 +479,7 @@
       "AB实验"
     ],
     "difficulty": "medium",
-    "chapter": "mod-data-analyst-c-1",
+    "chapter": "mod-data-analyst-c-2",
     "knowledge_points": [],
     "estimated_time": 4
   },
@@ -499,8 +515,10 @@
       "窗口函数"
     ],
     "difficulty": "hard",
-    "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-data-analyst-c-1",
+    "knowledge_points": [
+      "da-kp-0029"
+    ],
     "estimated_time": 5
   },
   {
@@ -537,7 +555,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-data-analyst-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0011"
+    ],
     "estimated_time": 3
   },
   {
@@ -613,7 +633,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0052"
+    ],
     "estimated_time": 4
   },
   {
@@ -689,7 +711,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-data-analyst-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "da-kp-0243"
+    ],
     "estimated_time": 2
   },
   {
@@ -707,7 +731,7 @@
       "缺失值"
     ],
     "difficulty": "medium",
-    "chapter": "mod-data-analyst-c-3",
+    "chapter": "mod-data-analyst-c-2",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -726,8 +750,10 @@
       "留存分析"
     ],
     "difficulty": "medium",
-    "chapter": "mod-data-analyst-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-data-analyst-c-3",
+    "knowledge_points": [
+      "da-kp-0137"
+    ],
     "estimated_time": 2
   },
   {

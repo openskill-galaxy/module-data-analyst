@@ -7,43 +7,43 @@
     "steps": [
       {
         "order": 1,
-        "title": "数据分析师训练 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "SQL 分组与表连接",
+        "description": "研习主题包括SQL、分组聚合、表连接。",
         "courseId": "mod-data-analyst-c-1",
         "lessonId": "mod-data-analyst-l-1"
       },
       {
         "order": 2,
-        "title": "数据分析师训练 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "窗口函数的排序与分组",
+        "description": "研习主题包括SQL、窗口函数。",
         "courseId": "mod-data-analyst-c-1",
         "lessonId": "mod-data-analyst-l-2"
       },
       {
         "order": 3,
-        "title": "数据分析师训练 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "pandas 索引与缺失值",
+        "description": "研习主题包括pandas、索引、缺失值。",
         "courseId": "mod-data-analyst-c-2",
         "lessonId": "mod-data-analyst-l-3"
       },
       {
         "order": 4,
-        "title": "数据分析师训练 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "读懂统计量与实验设计",
+        "description": "研习主题包括统计基础、描述统计、AB实验。",
         "courseId": "mod-data-analyst-c-2",
         "lessonId": "mod-data-analyst-l-4"
       },
       {
         "order": 5,
-        "title": "数据分析师训练 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "图表选择与展示偏差",
+        "description": "研习主题包括可视化、图表选择、数据伦理。",
         "courseId": "mod-data-analyst-c-3",
         "lessonId": "mod-data-analyst-l-5"
       },
       {
         "order": 6,
-        "title": "数据分析师训练 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "漏斗与留存指标",
+        "description": "研习主题包括业务分析、漏斗分析、留存分析。",
         "courseId": "mod-data-analyst-c-3",
         "lessonId": "mod-data-analyst-l-6"
       }
@@ -57,22 +57,22 @@
     "steps": [
       {
         "order": 1,
-        "title": "数据分析师训练 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "SQL 分组与表连接",
+        "description": "研习主题包括SQL、分组聚合、表连接。",
         "courseId": "mod-data-analyst-c-1",
         "lessonId": "mod-data-analyst-l-1"
       },
       {
         "order": 3,
-        "title": "数据分析师训练 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "pandas 索引与缺失值",
+        "description": "研习主题包括pandas、索引、缺失值。",
         "courseId": "mod-data-analyst-c-2",
         "lessonId": "mod-data-analyst-l-3"
       },
       {
         "order": 5,
-        "title": "数据分析师训练 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "图表选择与展示偏差",
+        "description": "研习主题包括可视化、图表选择、数据伦理。",
         "courseId": "mod-data-analyst-c-3",
         "lessonId": "mod-data-analyst-l-5"
       }
